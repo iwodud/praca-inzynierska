@@ -7,3 +7,8 @@ target/
 .idea/
 .vscode/
 .~lock.*
+
+# w repozytorium tylko kod
+dane/
+docs/
+sprawozdanie/
